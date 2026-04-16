@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* الحاوية الكبيرة بطول الشاشة */
+.main-wrapper {
+    height: 100vh;
+    display: flex;
+}
+
+/* الجزء الغامق (الديسكتوب والتابلت) */
+.contact-side {
+    background-color: #3b3a46; /* لون الكارد */
+    display: flex;
+    justify-content: center; /* سنترة الكارد */
+    align-items: center;
+}
+
+.contact-card {
+    text-align: center;
+    color: white;
+    width: 100%;
+    padding: 20px;
+}
+
+/* المسافة من الشمال في الديسكتوب والتابلت فقط */
+@media (min-width: 768px) {
+    .contact-side {
+        padding-left: 5%; /* دي المساحة اللي بتبعد الكارد عن الحافة الشمال */
+    }
+}
+
+.title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+    border-bottom: 3px solid #007bff;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+
+.divider {
+    width: 60%;
+    height: 1px;
+    background: rgba(255,255,255,0.2);
+    margin: 30px auto;
+}
+
+.social-text {
+    font-size: 14px;
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.social-links a {
+    background: #c3936d;
+    color: white;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* الجزء اليمين (الصورة) */
+.image-side {
+    background-image: url('https://images.unsplash.com/photo-1594911772125-07fc7a2d8d9f?q=80&w=2070');
+    background-size: cover;
+    background-position: center;
+}
+
+/* --- الموبايل (ممنوع اللمس في الترتيب) --- */
+@media (max-width: 767px) {
+    .main-wrapper {
+        height: auto; /* عشان السكرول */
+        display: block;
+    }
+    
+    .image-side {
+        height: 50vh; /* الصورة فوق */
+        width: 100%;
+    }
+    
+    .contact-side {
+        height: 50vh; /* الكارد تحت */
+        width: 100%;
+        padding-left: 0;
+    }
+}

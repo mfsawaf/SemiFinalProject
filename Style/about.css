@@ -1,0 +1,236 @@
+body {
+  overflow-x: hidden;
+}
+
+nav .container {
+  height: 70px;
+  position: relative;
+}
+
+h1,
+h2 {
+  font-family: "EB Garamond", serif;
+}
+
+@media (max-width: 991px) {
+  nav .logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+nav .container svg {
+  cursor: pointer;
+}
+
+nav .container li a {
+  color: black;
+  text-decoration: none;
+}
+
+section.hero .container {
+  padding: 0;
+}
+
+section.hero .container .box {
+  display: flex;
+  align-items: stretch;
+  margin: 0;
+}
+
+section.hero .container .box .rect {
+  background-color: #f7f6f5;
+  padding: 80px;
+  width: 50%;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+section.hero .container .box .img {
+  width: 50%;
+  height: 400px;
+  overflow: hidden;
+}
+
+section.hero .container .box .img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+@media (max-width: 768px) {
+  section.hero .container .box {
+    flex-direction: column;
+  }
+
+  section.hero .container .box .rect,
+  section.hero .container .box .img {
+    width: 100%;
+    height: 300px;
+  }
+
+  section.hero .container .box .rect {
+    padding: 40px 20px;
+  }
+}
+
+/* .team .card{
+  width: 255px;
+  margin: auto;
+} */
+
+section.team .container .card h5 {
+  font-size: 14px;
+  color: #3a3845;
+  font-weight: 600;
+  letter-spacing: 6%;
+  line-height: 20px;
+}
+
+section.team .container .card p {
+  font-size: 14px;
+  color: #807f86;
+  font-weight: 400;
+  line-height: 22px;
+}
+
+section.team .container .card img {
+  height: 321px;
+  object-fit: fill;
+}
+
+/* Section Register */
+.register {
+  width: 100%;
+}
+
+.newsletter {
+  background: #f5f5f5;
+}
+
+.small-text {
+  color: #777;
+  font-size: 14px;
+}
+
+.main-title {
+  font-size: 28px;
+  letter-spacing: 2px;
+}
+
+.email-input {
+  max-width: 400px;
+  border: none;
+  border-bottom: 1px solid #333;
+  border-radius: 0;
+}
+
+.email-input:focus {
+  box-shadow: none;
+  border-color: #000;
+}
+
+.footer {
+  background: #3a3845;
+  color: #fff;
+}
+
+.footer h6 {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.footer ul li {
+  margin-bottom: 8px;
+  color: #ccc;
+  cursor: pointer;
+}
+
+.footer ul li:hover {
+  color: #fff;
+}
+
+.divider {
+  width: 1px;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+@media (max-width: 991px) {
+  .main-title {
+    font-size: 22px;
+    letter-spacing: 1px;
+  }
+
+  .email-input {
+    max-width: 100%;
+  }
+
+  .footer {
+    text-align: center;
+  }
+
+  .footer img {
+    margin-bottom: 15px;
+  }
+
+  .footer p {
+    max-width: 400px;
+    margin: auto;
+  }
+
+  .divider {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .newsletter {
+    padding: 40px 15px;
+  }
+
+  .main-title {
+    font-size: 20px;
+  }
+
+  .footer .row > div {
+    margin-bottom: 25px;
+  }
+
+  .footer h6 {
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 575px) {
+  .main-title {
+    font-size: 18px;
+  }
+
+  .small-text {
+    font-size: 12px;
+  }
+
+  .footer {
+    padding: 40px 15px;
+  }
+
+  .footer ul li {
+    font-size: 14px;
+  }
+
+  .footer .text-center {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 575px) {
+  .newsletter button {
+    width: 100%;
+    max-width: 300px;
+  }
+}
