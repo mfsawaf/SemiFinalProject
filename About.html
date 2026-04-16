@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>MOON-Home</title>
+    <title>About Us</title>
 
     <!-- bootstrap v5.3.8 -->
     <link
@@ -21,7 +21,7 @@
       rel="stylesheet"
     />
     <!-- Local Style -->
-    <link rel="stylesheet" href="../Style/index.css" />
+    <link rel="stylesheet" href="./Style/about.css" />
   </head>
   <body>
     <nav>
@@ -123,10 +123,10 @@
         </div>
 
         <ul class="d-none d-lg-flex align-items-center gap-4 m-0 list-unstyled">
-          <li><a href="../HTML/index.html">Home</a></li>
-          <li><a href="../HTML/shop.html">Shop</a></li>
-          <li><a href="../HTML/About.html">About</a></li>
-          <li><a href="../HTML/contact.html">Contact</a></li>
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./shop.html">Shop</a></li>
+          <li><a href="./About.html">About</a></li>
+          <li><a href="./contact.html">Contact</a></li>
         </ul>
 
         <div class="d-flex gap-4">
@@ -195,320 +195,128 @@
       </div>
     </nav>
 
-    <main>
-      <div class="container">
-        <div
-          class="card d-flex flex-column align-items-center gap-5 gap-xl-5 rounded-0"
-        >
-          <img src="../images/Icon.png" alt="Logo" />
-          <p class="text-center text-white">
-            Handcrafted in Viet Nam since 1650
-          </p>
-          <h1 class="text-center text-white col-8">BAT TRANG DINNER SET</h1>
-          <a
-            class="text-center text-decoration-none border rounded-0 bg-white col-5 p-3"
-            href="../Pages/Shop.html"
-            >Shop Now</a
-          >
-        </div>
+    <div class="container">
+      <div class="title d-flex flex-column align-items-center gap-3 p-5">
+        <h1 class="text-uppercase">About Moon</h1>
+        <p>
+          Moon's handmade ceramic products have been around since 1650, let's
+          explore our journey
+        </p>
       </div>
-    </main>
+    </div>
 
     <section class="hero">
       <div class="container">
-        <div class="row text-center">
-          <div class="col-12 col-md-6 col-lg-3">
-            <img class="w-100" src="../images/1..png" alt="TABLEWARE" />
-            <p class="mt-2 fw-semibold fs-6">TABLEWARE</p>
-          </div>
-
-          <div class="col-12 col-md-6 col-lg-3">
-            <img class="w-100" src="../images/2..png" alt="HOME DECOR" />
-            <p class="mt-2 fw-semibold fs-6">HOME DECOR</p>
-          </div>
-
-          <div class="col-12 col-md-6 col-lg-3">
-            <img class="w-100" src="../images/3..png" alt="HOLIDAY" />
-            <p class="mt-2 fw-semibold fs-6">HOLIDAY</p>
-          </div>
-
-          <div class="col-12 col-md-6 col-lg-3">
-            <img class="w-100" src="../images/4..png" alt="COLLECTION" />
-            <p class="mt-2 fw-semibold fs-6">COLLECTION</p>
-          </div>
-        </div>
-        <div
-          class="card d-flex flex-column flex-md-row rounded-0 border-0 mt-5"
-        >
+        <!-- BOX 1 -->
+        <div class="box d-flex flex-column flex-md-row align-items-center">
           <div
-            class="card-body d-flex flex-column align-items-center justify-content-between"
+            class="rect d-flex flex-column gap-3 justify-content-center align-content-center"
           >
-            <h2 class="text-uppercase fw-bold text-center">
-              Up to 40% off our Christmas collection
-            </h2>
+            <h2 class="text-center fw-bold">1910</h2>
             <p class="text-center">
               Lorem ipsum dolor sit amet consectetur adipiscing eli mattis sit
               phasellus mollis sit aliquam sit nullam neque ultrices.
             </p>
-            <a
-              class="text-black link-offset-1 fw-semibold"
-              href="../Pages/Shop.html"
-              >SHOP NOW</a
-            >
           </div>
-          <div class="card-img">
-            <img src="../images/Christmas.png" alt="Christmas" />
+
+          <div class="img">
+            <img src="./images/about1.png" alt="about-1" />
+          </div>
+        </div>
+
+        <!-- BOX 2  -->
+        <div class="box d-flex flex-column flex-md-row align-items-center">
+          <!-- IMAGE -->
+          <div class="img order-2 order-md-1">
+            <img src="./images/about2.jpg" alt="about-2" />
+          </div>
+
+          <!-- RECT -->
+          <div
+            class="rect d-flex flex-column gap-3 justify-content-center align-content-center order-1 order-md-2"
+          >
+            <h2 class="text-center fw-bold">1990</h2>
+            <p class="text-center">
+              Maecenas sem eros, rutrum vitae risus eget, vulputate aliquam
+              nisi. dolor sit amet consectetur adipiscing eli mattis sit
+              phasellus mollis sit aliquam sit
+            </p>
+          </div>
+        </div>
+
+        <!-- BOX 3 -->
+        <div class="box d-flex flex-column flex-md-row align-items-center">
+          <div
+            class="rect d-flex flex-column gap-3 justify-content-center align-content-center"
+          >
+            <h2 class="text-center fw-bold">2010</h2>
+            <p class="text-center">
+              Rutrum vitae risus eget, vulputate aliquam nisi ex gravida neque
+              tempus. sit aliquam sit nullam neque ultrices.
+            </p>
+          </div>
+
+          <div class="img">
+            <img src="./images/about3.png" alt="about-3" />
           </div>
         </div>
       </div>
     </section>
 
-    <section class="products">
+    <section class="team pt-5 pb-5">
       <div class="container">
-        <h2 class="text-uppercase fw-semibold text-center mb-5">
-          Best Sellers
-        </h2>
-        <div
-          class="cards row row-cols-1 row-cols-md-2 row-cols-lg-4 gx-0 g-4 justify-content-center mx-0"
-        >
-          <div class="card border-0" style="width: 18rem">
-            <img
-              src="../images/product1.jpg"
-              class="card-img-top rounded-0"
-              alt="Product 1"
-            />
-            <div class="card-body d-flex flex-column justify-content-between">
-              <h3 class="card-title">Porcelain Dinner Plate</h3>
-              <h4>$49.00</h4>
-              <p class="card-text">
-                Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.
-              </p>
-              <a
-                href="#"
-                class="btn btn-primary bg-transparent text-black rounded-0 fw-semibold"
-                >ADD TO CART</a
-              >
+        <h2 class="text-center fw-bold mb-5">MEET OUR TEAM</h2>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="card border-0">
+              <img
+                src="./images/team1.png"
+                alt="team-1"
+                class="card-img-top rounded-0 w-100"
+              />
+              <div class="card-body text-center">
+                <h5 class="card-title text-uppercase">Bernie PATTERSON</h5>
+                <p class="card-text">Founder & CEO</p>
+              </div>
             </div>
           </div>
-          <div class="card border-0" style="width: 18rem">
-            <img
-              src="../images/product2.jpg"
-              class="card-img-top rounded-0"
-              alt="Product 1"
-            />
-            <div class="card-body d-flex flex-column justify-content-between">
-              <h3 class="card-title">Porcelain Dinner Plate</h3>
-              <h4>$49.00</h4>
-              <p class="card-text">
-                Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.
-              </p>
-              <a
-                href="#"
-                class="btn btn-primary bg-transparent text-black rounded-0 fw-semibold"
-                >ADD TO CART</a
-              >
+          <div class="col-md-6 col-lg-3">
+            <div class="card border-0">
+              <img
+                src="./images/team2.png"
+                alt="team-1"
+                class="card-img-top rounded-0 w-100"
+              />
+              <div class="card-body text-center">
+                <h5 class="card-title text-uppercase">Ophelia Vase</h5>
+                <p class="card-text">Creative Director</p>
+              </div>
             </div>
           </div>
-          <div class="card border-0" style="width: 18rem">
-            <img
-              src="../images/product3.jpg"
-              class="card-img-top rounded-0"
-              alt="Product 1"
-            />
-            <div class="card-body d-flex flex-column justify-content-between">
-              <h3 class="card-title">Porcelain Dinner Plate</h3>
-              <h4>$49.00</h4>
-              <p class="card-text">
-                Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.
-              </p>
-              <a
-                href="#"
-                class="btn btn-primary bg-transparent text-black rounded-0 fw-semibold"
-                >ADD TO CART</a
-              >
+          <div class="col-md-6 col-lg-3">
+            <div class="card border-0">
+              <img
+                src="./images/team3.png"
+                alt="team-1"
+                class="card-img-top rounded-0 w-100"
+              />
+              <div class="card-body text-center">
+                <h5 class="card-title text-uppercase">Corbin Hossain</h5>
+                <p class="card-text">Artist</p>
+              </div>
             </div>
           </div>
-          <div class="card border-0" style="width: 18rem">
-            <img
-              src="../images/product4.jpg"
-              class="card-img-top rounded-0"
-              alt="Product 1"
-            />
-            <div class="card-body d-flex flex-column justify-content-between">
-              <h3 class="card-title">Porcelain Dinner Plate</h3>
-              <h4>$49.00</h4>
-              <p class="card-text">
-                Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.
-              </p>
-              <a
-                href="#"
-                class="btn btn-primary bg-transparent text-black rounded-0 fw-semibold"
-                >ADD TO CART</a
-              >
-            </div>
-          </div>
-          <div class="card border-0" style="width: 18rem">
-            <img
-              src="../images/product1.jpg"
-              class="card-img-top rounded-0"
-              alt="Product 1"
-            />
-            <div class="card-body d-flex flex-column justify-content-between">
-              <h3 class="card-title">Porcelain Dinner Plate</h3>
-              <h4>$49.00</h4>
-              <p class="card-text">
-                Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.
-              </p>
-              <a
-                href="#"
-                class="btn btn-primary bg-transparent text-black rounded-0 fw-semibold"
-                >ADD TO CART</a
-              >
-            </div>
-          </div>
-          <div class="card border-0" style="width: 18rem">
-            <img
-              src="../images/product2.jpg"
-              class="card-img-top rounded-0"
-              alt="Product 1"
-            />
-            <div class="card-body d-flex flex-column justify-content-between">
-              <h3 class="card-title">Porcelain Dinner Plate</h3>
-              <h4>$49.00</h4>
-              <p class="card-text">
-                Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.
-              </p>
-              <a
-                href="#"
-                class="btn btn-primary bg-transparent text-black rounded-0 fw-semibold"
-                >ADD TO CART</a
-              >
-            </div>
-          </div>
-          <div class="card border-0" style="width: 18rem">
-            <img
-              src="../images/product3.jpg"
-              class="card-img-top rounded-0"
-              alt="Product 1"
-            />
-            <div class="card-body d-flex flex-column justify-content-between">
-              <h3 class="card-title">Porcelain Dinner Plate</h3>
-              <h4>$49.00</h4>
-              <p class="card-text">
-                Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.
-              </p>
-              <a
-                href="#"
-                class="btn btn-primary bg-transparent text-black rounded-0 fw-semibold"
-                >ADD TO CART</a
-              >
-            </div>
-          </div>
-          <div class="card border-0" style="width: 18rem">
-            <img
-              src="../images/product4.jpg"
-              class="card-img-top rounded-0"
-              alt="Product 1"
-            />
-            <div class="card-body d-flex flex-column justify-content-between">
-              <h3 class="card-title">Porcelain Dinner Plate</h3>
-              <h4>$49.00</h4>
-              <p class="card-text">
-                Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.
-              </p>
-              <a
-                href="#"
-                class="btn btn-primary bg-transparent text-black rounded-0 fw-semibold"
-                >ADD TO CART</a
-              >
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="newArrivals">
-      <div class="container pb-5">
-        <h2 class="text-uppercase fw-semibold text-center mb-5">
-          DISCOVER NEW ARRIVALS
-        </h2>
-        <div
-          class="cards row row-cols-1 row-cols-md-2 row-cols-lg-4 gx-0 g-4 justify-content-center mx-0"
-        >
-          <div class="card border-0" style="width: 18rem">
-            <img
-              src="../images/product5.jpg"
-              class="card-img-top rounded-0"
-              alt="Product 1"
-            />
-            <div class="card-body d-flex flex-column justify-content-between">
-              <h3 class="card-title">Porcelain Dinner Plate</h3>
-              <h4>$49.00</h4>
-              <p class="card-text">
-                Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.
-              </p>
-              <a
-                href="#"
-                class="btn btn-primary bg-transparent text-black rounded-0 fw-semibold"
-                >ADD TO CART</a
-              >
-            </div>
-          </div>
-          <div class="card border-0" style="width: 18rem">
-            <img
-              src="../images/product6.jpg"
-              class="card-img-top rounded-0"
-              alt="Product 1"
-            />
-            <div class="card-body d-flex flex-column justify-content-between">
-              <h3 class="card-title">Porcelain Dinner Plate</h3>
-              <h4>$49.00</h4>
-              <p class="card-text">
-                Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.
-              </p>
-              <a
-                href="#"
-                class="btn btn-primary bg-transparent text-black rounded-0 fw-semibold"
-                >ADD TO CART</a
-              >
-            </div>
-          </div>
-          <div class="card border-0" style="width: 18rem">
-            <img
-              src="../images/product7.jpg"
-              class="card-img-top rounded-0"
-              alt="Product 1"
-            />
-            <div class="card-body d-flex flex-column justify-content-between">
-              <h3 class="card-title">Porcelain Dinner Plate</h3>
-              <h4>$49.00</h4>
-              <p class="card-text">
-                Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.
-              </p>
-              <a
-                href="#"
-                class="btn btn-primary bg-transparent text-black rounded-0 fw-semibold"
-                >ADD TO CART</a
-              >
-            </div>
-          </div>
-          <div class="card border-0" style="width: 18rem">
-            <img
-              src="../images/product8.jpg"
-              class="card-img-top rounded-0"
-              alt="Product 1"
-            />
-            <div class="card-body d-flex flex-column justify-content-between">
-              <h3 class="card-title">Porcelain Dinner Plate</h3>
-              <h4>$49.00</h4>
-              <p class="card-text">
-                Lorem ipsum dolor sit amet conse bolli tetur adipiscing elit.
-              </p>
-              <a
-                href="#"
-                class="btn btn-primary bg-transparent text-black rounded-0 fw-semibold"
-                >ADD TO CART</a
-              >
+          <div class="col-md-6 col-lg-3">
+            <div class="card border-0">
+              <img
+                src="./images/team4.png"
+                alt="team-1"
+                class="card-img-top rounded-0 w-100"
+              />
+              <div class="card-body text-center">
+                <h5 class="card-title text-uppercase">Seren Bowl</h5>
+                <p class="card-text">Marketing</p>
+              </div>
             </div>
           </div>
         </div>
@@ -538,7 +346,7 @@
         <div class="container">
           <div class="row gy-5">
             <div class="col-lg-4">
-              <img src="../images/logo.png" alt="Logo" />
+              <img src="./images/logo.png" alt="Logo" />
               <p>
                 Lorem ipsum dolor sit amet consectetur adipiscing elit aliquam
                 mauris sed ma
