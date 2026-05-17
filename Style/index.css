@@ -31,47 +31,85 @@ nav .container li a {
 }
 
 /* Main Content Styles */
-main {
+.main-wrapper {
+  position: relative;
   min-height: 80vh;
-  background-image: url("../images/backgroundMain.jpg");
-  background-size: cover;
-  background-position: center;
-  display: flex;
+  height: fit-content;
 }
 
-main .container .card {
-  background-color: #826f66;
-  padding-top: 120px;
+.main-img {
+  position: absolute;
+  inset: 0;
   width: 100%;
-  max-width: 400px;
-  min-height: 80vh;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 
-main .container .card h1 {
+.main-wrapper .card {
+  position: relative;
+  left: 120px;
+  z-index: 1;
+  width: 400px;
+  min-height: 80vh;
+  background-color: #826f66;
+  padding: 80px 40px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.main-wrapper .card h1 {
   font-family: "EB Garamond", serif;
 }
 
-main .container .card a {
+.main-wrapper .card a {
   color: #826f66;
   cursor: pointer;
 }
 
 @media (max-width: 768px) {
-  main {
-    width: 100%;
+  .main-wrapper {
+    position: static;
+    height: auto;
+    min-height: auto;
+    display: flex;
     flex-direction: column;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
   }
 
-  main .container .card {
+  .main-img {
+    position: static;
     width: 100%;
+    height: 50vh;
+    object-fit: cover;
+  }
+
+  .main-wrapper .card {
+    position: static;
+    width: 100%;
+    min-height: auto;
     padding: 40px 20px;
   }
 }
 
 /* section Hero */
+section.hero {
+  --bs-gutter-x: 0 !important;
+}
+
 section.hero .container {
   padding-top: 100px;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
 }
+
+/* section.hero .container .row {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+} */
 
 section.hero .container .card .card-body {
   background-color: #f7f6f5;
@@ -106,7 +144,7 @@ section.hero .container .card img {
 
 @media (min-width: 768px) and (max-width: 1024px) {
   section.hero .container .card .card-body {
-    width: 50%;
+    width: 50% !important;
   }
 
   section.hero .container .card .card-body h2 {
@@ -130,9 +168,32 @@ section.hero .container .card img {
 }
 
 @media (max-width: 767px) {
-  .container {
-    padding-left: 0;
-    padding-right: 0;
+  section.hero .container {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  section.hero .col-12 {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  
+  section.hero .container .card .card-body h2 {
+    font-family: "EB Garamond", serif;
+    color: #3a3845;
+    font-size: 20px;
+    line-height: 24px;
+    width: 230px;
+  }
+
+  section.hero .container .card .card-body p {
+    font-family: "EB Garamond", serif;
+    color: #595667;
+    font-weight: 300;
+    font-size: 10px;
+    line-height: 20px;
+    width: 220px;
   }
 }
 
@@ -177,7 +238,6 @@ section.products .container .card a {
   font-size: 12px;
   margin-top: 30px;
 }
-
 
 /* Section New Arrivals */
 section.newArrivals .container {
@@ -253,7 +313,7 @@ section.newArrivals .container .card a {
 }
 
 .footer {
-  background: #3A3845;
+  background: #3a3845;
   color: #fff;
 }
 
@@ -277,7 +337,6 @@ section.newArrivals .container .card a {
   height: 100%;
   background: rgba(255, 255, 255, 0.2);
 }
-
 
 @media (max-width: 991px) {
   .main-title {
